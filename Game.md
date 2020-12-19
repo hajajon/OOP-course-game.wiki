@@ -15,7 +15,7 @@ To create an Arena, do this:
 `arena.setGraph(DWGraph_DS graph);`
 `arena.setGame(game_service);`
 
-##CL_Agent
+## CL_Agent
 
 This class create an ocject who represent an agent to play with. moreover, CL_Agent has a method which is the main logically method to calculate the next node.
 
