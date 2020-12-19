@@ -1,1 +1,1 @@
-![Score board](https://imgur.com/pkZJGjV)
+![Score board](https://i.imgur.com/pkZJGjV.png)
